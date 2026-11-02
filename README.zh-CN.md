@@ -2,9 +2,7 @@
 
 [English](README.md) · [中文](README.zh-CN.md)
 
-商品缺货可能使零售商错过销售机会，但已记录的销量不能直接说明哪些商品需要优先关注。我主导了这项基于真实零售历史的 AI 辅助分析，聚焦缺货调查和销售预测比较。
-
-**我的职责：** 提出业务和可视化需求、审阅最终输出；AI 辅助完成分析与工程实现。
+商品缺货可能使零售商错过销售机会，但已记录的销量不能直接说明哪些商品需要优先关注。这个项目基于真实零售历史，聚焦缺货调查和销售预测比较。
 
 **[打开真实数据 Demo](https://hql7-luo.github.io/demos/supply-chain/)** · 200 条真实门店-商品序列 / 19,400 条日记录 · 无需登录。[双语案例页](https://hql7-luo.github.io/projects/supply-chain-decision-intelligence.html)
 
@@ -30,14 +28,14 @@
 
 **怎样体验已有切换：** 在线 Demo 保持 **Critical + High Risk**，选 **Top 20 / Top 50**，比较 **Pipeline priority** 与 **Recent observed sales**，点击 Review 查看原因、历史和预测。Top 20/50 是调查容量。在线销量排序用最近 28 天；本地 Streamlit 的 **Highest observed sales** 用完整 97 天，并显示 ABC 列。当前没有专用 A-only 在线按钮，这里是基于已有字段的调查定义，不是新增分数或优化算法。[英文管理行动 brief](docs/management_brief.md)
 
-## 我的贡献与项目展示的能力
+## 项目展示的能力
 
-这是个人 AI 辅助项目。我主导库存风险、需求预测和供应决策方向，提出功能、业务分析及可视化要求，审阅最终输出。AI 辅助完成数据处理、预测分析、Dashboard 和工程测试。
-
-项目展示业务问题定义、分析证据审阅、预测与库存风险概念、管理沟通；技术实现包含 Python、SQL、时间验证和 Streamlit。个人贡献对应项目方向、需求和输出审阅，技术实现由 AI 辅助。
+项目展示业务问题定义、分析证据审阅、预测与库存风险概念、管理沟通；技术实现包含 Python、SQL、时间验证和 Streamlit。
 
 ## 深层证据与界限
 
 五张原始分析图、完整模型比较、SQL 和原始缺货排序示例继续保留在[英文 README](README.md#detailed-analytical-evidence)及[生成的技术报告](docs/generated_analysis.md)。[方法](docs/methodology.md) · [数据质量](docs/data_quality_report.md) · [来源和许可](data/LICENSE.md) · [Demo 范围](docs/online_demo.md)
 
 线上 Demo 是按可用性组确定性选择的真实子集，不代表总体；其 KPI 和 ABC 分类仅属于这 200 条序列。没有产生新的全量 Top 20/50 名单。项目不包含当前库存、采购订单、供应商交期、价格成本、保质期或损耗成本；场景使用显式假设。管理视图用于调查和敏感性讨论，不代表正式库存优化、自动下单、已实现节省或真实企业部署。
+
+罗浩绮的独立项目。我确定问题，核对数据和结果，并决定结论；代码实现借助了 AI 工具。

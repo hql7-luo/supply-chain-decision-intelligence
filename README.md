@@ -2,9 +2,7 @@
 
 [English](README.md) · [中文](README.zh-CN.md)
 
-Retailers can miss sales opportunities when products are unavailable, but recorded sales alone do not show which products need attention. I led an AI-assisted analysis of real retail history to focus stockout investigations and compare sales forecasts.
-
-**My role:** business requirements and final-output review; AI assisted implementation.
+Retailers can miss sales opportunities when products are unavailable, but recorded sales alone do not show which products need attention. This project uses real retail history to focus stockout investigations and compare sales forecasts.
 
 **[Try the real-data Demo](https://hql7-luo.github.io/demos/supply-chain/)** · 200 real series / 19,400 observations · no sign-in. [Management brief](docs/management_brief.md) · [Bilingual case study](https://hql7-luo.github.io/projects/supply-chain-decision-intelligence.html)
 
@@ -23,8 +21,6 @@ The overview summarizes **full-data evidence** and suggested investigation steps
 | **SES: 36.0% forecast error · per-series selection: 37.4%** | Keep the stronger simple baseline visible; lower WAPE is better, and adoption still needs new-period validation |
 
 **Data scope:** [Dingdong-Inc / FreshRetailNet-50K](https://huggingface.co/datasets/Dingdong-Inc/FreshRetailNet-50K), CC BY 4.0; **4.85M observations / 50,000 store–product series / 865 products / 97 days**, March 28–July 2, 2024. Sales are globally normalized, not physical units or revenue. The availability window is June 5–July 2; all forecast comparisons share the June 26–July 2 holdout.
-
-**My contribution:** I led this personal, AI-assisted project, defined the inventory-risk, forecasting and management-report requirements, and reviewed the final outputs. AI assisted the data processing, forecast analysis, dashboard implementation and engineering tests.
 
 **Skills demonstrated:** business problem framing, analytical evidence review, forecasting and inventory-risk concepts, and management communication. The implementation uses Python, SQL and Streamlit.
 
@@ -182,3 +178,5 @@ data/demo/            Small attributed real-data adaptation, committed
 The data covers **2024-03-28–2024-07-02**, not current inventory. It contains no on-hand quantity, unit price/cost, supplier, purchase order, shelf life or spoilage cost. Consequently there are no actual inventory values, turnover, EOQ, supplier rankings, realized service levels or executable replenishment orders. All monetary or physical-unit conclusions would need additional data. The normal-approximation planning formula assumes independent stationary demand and lead time; it is particularly limited for perishable/intermittent and stockout-censored demand. Annual seasonality and lost demand are not estimated.
 
 Code is MIT licensed; source and derived data retain their separate CC BY 4.0 attribution. See [data rights](data/LICENSE.md).
+
+Independent project by Haoqi Luo. I chose the question, checked the data and results, and decided the conclusions. AI coding tools helped with the implementation.
