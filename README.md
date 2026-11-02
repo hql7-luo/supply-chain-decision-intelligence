@@ -16,6 +16,7 @@ The overview summarizes **full-data evidence** and suggested investigation steps
 
 | Evidence from the full dataset | Business recommendation |
 | --- | --- |
+| **44.0% of daily store-product records had a stockout**; 19.7% of operating hours were unavailable | Check availability before treating low recorded sales as low demand |
 | **40,591 series (81.2%) are Critical / High Risk** in the latest 28 days | Choose a limited investigation workload; a flag does not authorize an order |
 | **122 / 865 products (14.1%) contribute ≥80% of observed sales** | Focus review capacity on high-contribution products with recurring availability issues |
 | **SES: 36.0% forecast error · per-series selection: 37.4%** | Keep the stronger simple baseline visible; lower WAPE is better, and adoption still needs new-period validation |
